@@ -1402,7 +1402,7 @@
         }
         
         .headshot {
-            mask-size: contain;
+            mask-size: auto 100%;
         }
 
         /* PADDING MATCHES .IMAGE-GRID SIDE PADDING SO COLUMNS LINE UP */
