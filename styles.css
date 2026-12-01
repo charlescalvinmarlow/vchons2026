@@ -456,7 +456,7 @@
     }
 
     #about-link {
-        padding: 40px;
+        padding: 40px 40px 0 0;
         position: fixed;
         z-index: 50;
         width: clamp(170px, 15vw, 300px);
