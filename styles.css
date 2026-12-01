@@ -1217,22 +1217,26 @@
             display: initial;
         }
 
+        main {
+            height: 100svh;
+        }
+        
         #down-arrow {
             width: 100%;
             display: flex;
             justify-content: center;
-            padding: 2vh;
+            padding: 2svh;
             animation: bob infinite alternate 1.5s ease-in-out;
             img {
-                max-width: 10vw;
+                max-width: clamp(30px, 10vw, 40px);
             }
         }
 
         .image-grid {
             grid-template-columns: repeat(10, 1fr);
-            grid-template-rows: repeat(18, 4.4dvh);
-            padding: 70px 30px 8vh;
-            height: 90vh;
+            grid-template-rows: repeat(18, 4.4svh);
+            padding: 70px 30px 20px;
+            height: auto;
         }
 
         #uts {
