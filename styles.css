@@ -1063,6 +1063,10 @@
                 background: center / cover url(images/katie/katie_1.gif);
                 opacity: 1;
             }
+
+            #year {
+                grid-column: 2 / 9;
+            }
         }
 
         body:has(#kaya:hover) {

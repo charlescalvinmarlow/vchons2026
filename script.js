@@ -164,7 +164,7 @@ jom.addEventListener("mouseout", (event) => {
 })
 
 katie.addEventListener("mouseover", (event) => {
-    addText('KATIE', 'BAYNE', '', 'HEALING THE', 'INTERNET,', 'BIT BY BIT', '')
+    addText('KATIE', 'BAYNE', '', 'HEALING THE', 'INTERNET,', 'BIT BY', 'BIT')
 })
 katie.addEventListener("mouseout", (event) => {
     resetText();
