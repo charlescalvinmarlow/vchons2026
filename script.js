@@ -61,7 +61,7 @@ arkie.addEventListener("mouseout", (event) => {
 })
 
 chantelle.addEventListener("mouseover", (event) => {
-    addText('CHANTELLE', 'CORTEZ', 'MAGLALANG', '', 'TANIM', 'TRACING ROOTS TO A', 'PLANTLY ATTENTION')
+    addText('CHANTELLE', 'CORTEZ', 'MAGLALANG', '', 'TANIM:', 'TRACING ROOTS TO A', 'PLANTLY ATTENTION')
 })
 chantelle.addEventListener("mouseout", (event) => {
     resetText();

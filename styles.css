@@ -1066,6 +1066,9 @@
                 opacity: 1;
             }
 
+            #showcase {
+                grid-column: 1 / 9;
+            }
             #year {
                 grid-column: 2 / 9;
             }
