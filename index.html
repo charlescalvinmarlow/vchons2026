@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,8 +10,9 @@
     <link rel="stylesheet" href="styles.css?v=1.0.2">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-	<link href="https://fonts.googleapis.com/css2?family=Redaction+10:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Redaction+10:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
     <link rel="icon" href="/images/favicon.svg">
 
     <!-- meta properties for social media sharing -->
@@ -24,160 +26,279 @@
 
 
 </head>
+
 <body>
     <header>
     </header>
-    <main>
-        <p id="dates">26 Nov - 4 Dec 2026</p>
-        <div id="tags">
-            <span>Tags: </span>
-            <span class="publication tag">Publication</span>
-            <span class="digital tag">Digital</span>
-            <span class="video tag">Video</span>
-        </div>
-        <a href="/about" id="about-link">About →</a>
-        <div class="image-grid">
-            <a class="headshot" id="anja" href="/anja"></a>
-            <a class="headshot" id="arkie" href="/arkie"></a>
-            <a class="headshot" id="chantelle" href="/chantelle"></a>
-            <a class="headshot" id="charles" href="/charles"></a>
-            <a class="headshot" id="charli" href="/charli"></a>
-            <a class="headshot" id="cheylon" href="/cheylon"></a>
-            <a class="headshot" id="daniel" href="/daniel"></a>
-            <a class="headshot" id="elaine" href="/elaine"></a>
-            <a class="headshot" id="ellie" href="/ellie"></a>
-            <a class="headshot" id="jade" href="/jade"></a>
-            <a class="headshot" id="james" href="/james"></a>
-            <a class="headshot" id="jenn" href="/jenn"></a>
-            <a class="headshot" id="jessie" href="/jessie"></a>
-            <a class="headshot" id="jie" href="/jie"></a>
-            <a class="headshot" id="joe" href="/joe"></a>
-            <a class="headshot" id="joel" href="/joel"></a>
-            <a class="headshot" id="jom" href="/jom"></a>
-            <a class="headshot" id="katie" href="/katie"></a>
-            <a class="headshot" id="kaya" href="/kaya"></a>
-            <a class="headshot" id="kk" href="/kk"></a>
-            <a class="headshot" id="lucien" href="/lucien"></a>
-            <a class="headshot" id="mac" href="/mackenzie"></a>
-            <a class="headshot" id="pat" href="/patrick"></a>
-            <a class="headshot" id="shu" href="/shu"></a>
-            <a class="headshot" id="sophie" href="/sophie" aria-label="Sophie Zhang – An Index of Memory"></a>
-            <a class="headshot" id="tom" href="/thomas"></a>
+    <!-- mobile scroll-linked fade: see "MOBILE HOME" in styles.css and script.js -->
+    <div id="home-scroll">
+        <main>
+            <p id="dates">26 Nov - 4 Dec 2026</p>
+            <div id="tags">
+                <span>Tags: </span>
+                <span class="publication tag">Publication</span>
+                <span class="digital tag">Digital</span>
+                <span class="video tag">Video</span>
+            </div>
+            <a href="/about" id="about-link">About →</a>
+            <!-- on mobile the grid pins here while the arrow + names scroll up under the hero text -->
+            <div id="hero-pin">
+                <div class="image-grid">
+                    <a class="headshot" id="anja" href="/anja"></a>
+                    <a class="headshot" id="arkie" href="/arkie"></a>
+                    <a class="headshot" id="chantelle" href="/chantelle"></a>
+                    <a class="headshot" id="charles" href="/charles"></a>
+                    <a class="headshot" id="charli" href="/charli"></a>
+                    <a class="headshot" id="cheylon" href="/cheylon"></a>
+                    <a class="headshot" id="daniel" href="/daniel"></a>
+                    <a class="headshot" id="elaine" href="/elaine"></a>
+                    <a class="headshot" id="ellie" href="/ellie"></a>
+                    <a class="headshot" id="jade" href="/jade"></a>
+                    <a class="headshot" id="james" href="/james"></a>
+                    <a class="headshot" id="jenn" href="/jenn"></a>
+                    <a class="headshot" id="jessie" href="/jessie"></a>
+                    <a class="headshot" id="jie" href="/jie"></a>
+                    <a class="headshot" id="joe" href="/joe"></a>
+                    <a class="headshot" id="joel" href="/joel"></a>
+                    <a class="headshot" id="jom" href="/jom"></a>
+                    <a class="headshot" id="katie" href="/katie"></a>
+                    <a class="headshot" id="kaya" href="/kaya"></a>
+                    <a class="headshot" id="kk" href="/kk"></a>
+                    <a class="headshot" id="lucien" href="/lucien"></a>
+                    <a class="headshot" id="mac" href="/mackenzie"></a>
+                    <a class="headshot" id="pat" href="/patrick"></a>
+                    <a class="headshot" id="shu" href="/shu"></a>
+                    <a class="headshot" id="sophie" href="/sophie" aria-label="Sophie Zhang – An Index of Memory"></a>
+                    <a class="headshot" id="tom" href="/thomas"></a>
 
-            <div class="title-text" id="uts">
-                <p id="utsP">UTS</p>
-            </div>
-            <div class="title-text" id="visual">
-                <p id="visualP">VISUAL</p>
-            </div>
-            <div class="title-text" id="communication">
-                <p id="communicationP">COMMUNICATION</p>
-            </div>
-            <div class="title-text" id="honours">
-                <p id="honoursP">HONOURS</p>
-            </div>
-            <div class="title-text" id="showcase">
-                <p id="showcaseP">SHOWCASE</p>
-            </div>
-            <div class="title-text" id="year">
-                <p id="yearP">2026</p>
-            </div>
-            <div class="title-text" id="extra-text">
-                <p id="extra-textP"></p>
+                    <div class="title-text" id="uts">
+                        <p id="utsP">UTS</p>
+                    </div>
+                    <div class="title-text" id="visual">
+                        <p id="visualP">VISUAL</p>
+                    </div>
+                    <div class="title-text" id="communication">
+                        <p id="communicationP">COMMUNICATION</p>
+                    </div>
+                    <div class="title-text" id="honours">
+                        <p id="honoursP">HONOURS</p>
+                    </div>
+                    <div class="title-text" id="showcase">
+                        <p id="showcaseP">SHOWCASE</p>
+                    </div>
+                    <div class="title-text" id="year">
+                        <p id="yearP">2026</p>
+                    </div>
+                    <div class="title-text" id="extra-text">
+                        <p id="extra-textP"></p>
+                    </div>
+
+                    <div class="project-image"></div>
+                    <!-- Duplicate of the headshot link, so hidden from screen readers and tab order -->
+                    <a class="project-image" id="sophie-hero" href="sophie.html" aria-hidden="true" tabindex="-1"></a>
+                </div>
             </div>
 
-            <div class="project-image"></div>
-            <!-- Duplicate of the headshot link, so hidden from screen readers and tab order -->
-            <a class="project-image" id="sophie-hero" href="sophie.html" aria-hidden="true" tabindex="-1"></a>
-        </div>
+            <!-- mobile things -->
+            <div id="down-arrow" class="mobile">
+                <img src="/images/down-arrow.svg" alt="">
+            </div>
 
-        <!-- mobile things -->
-        <div id="down-arrow" class="mobile">
-            <img src="/images/down-arrow.svg" alt="">
-        </div>
-        
-    </main>
-    <div class="mobile" id="m-index">
+        </main>
+    </div>
+    <nav class="mobile" id="m-names" aria-label="Students">
+        <!-- 2-column grid per student: name + title | hero image. The name on the
+             active line (and its neighbours) grows bigger; see script.js -->
         <ul>
             <li>
-                <a href="/anja/"><span>Anja Clausius</span><span>Digital Disembodiment</span></a>
+                <a href="/anja/" data-colour="anja">
+                    <span class="m-name">Anja Clausius</span>
+                    <span class="m-title">Digital Disembodiment</span>
+                    <img data-src="/images/anja/hero.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/arkie/"><span>Arkie Thomas</span><span>WEIRDGIRLS</span></a>
+                <a href="/arkie/" data-colour="arkie">
+                    <span class="m-name">Arkie Thomas</span>
+                    <span class="m-title">WEIRDGIRLS</span>
+                    <img data-src="/images/arkie/img3.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/chantelle/"><span>Chantelle Cortez Maglalang</span><span>Tanim: Tracing roots to a plantly attention</span></a>
+                <a href="/chantelle/" data-colour="chantelle">
+                    <span class="m-name">Chantelle Cortez Maglalang</span>
+                    <span class="m-title">Tanim: Tracing roots to a plantly attention</span>
+                    <img data-src="/images/chantelle/Tanim-1.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/charles/"><span>Charles Marlow</span><span>forestofthe.cloud</span></a>
+                <a href="/charles/" data-colour="charles">
+                    <span class="m-name">Charles Marlow</span>
+                    <span class="m-title">forestofthe.cloud</span>
+                    <img data-src="/images/charles/hero.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/charli/"><span>Charli Krite</span><span>Objects of Interest</span></a>
+                <a href="/charli/" data-colour="charli">
+                    <span class="m-name">Charli Krite</span>
+                    <span class="m-title">Objects of Interest</span>
+                    <img data-src="/images/charli/CK_Image1.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/cheylon/"><span>Cheylon Devine</span><span>Vestiges of the Sea</span></a>
+                <a href="/cheylon/" data-colour="cheylon">
+                    <span class="m-name">Cheylon Devine</span>
+                    <span class="m-title">Vestiges of the Sea</span>
+                    <img data-src="/images/cheylon/cheylon-0hero.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/daniel/"><span>Daniel Sjögren</span><span>Everything Goes</span></a>
+                <a href="/daniel/" data-colour="dan">
+                    <span class="m-name">Daniel Sjögren</span>
+                    <span class="m-title">Everything Goes</span>
+                    <img data-src="/images/daniel/daniel_1.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/elaine/"><span>Elaine Cabansag</span><span>PLAYGROUND</span></a>
+                <a href="/elaine/" data-colour="elaine">
+                    <span class="m-name">Elaine Cabansag</span>
+                    <span class="m-title">PLAYGROUND</span>
+                    <img data-src="/images/elaine/elaine_0.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/ellie/"><span>Ellie Jiyoon Park</span><span>The Word He Left</span></a>
+                <a href="/ellie/" data-colour="ellie">
+                    <span class="m-name">Ellie Jiyoon Park</span>
+                    <span class="m-title">The Words He Left</span>
+                    <img data-src="/images/ellie/ElliePark_1.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/jade/"><span>Jade Yeo</span><span>Diagnosing Bias</span></a>
+                <a href="/jade/" data-colour="jade">
+                    <span class="m-name">Jade Yeo</span>
+                    <span class="m-title">Diagnosing Bias</span>
+                    <img data-src="/images/jade/jade_1.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/james/"><span>James Campbell</span><span>The Barrier</span></a>
+                <a href="/james/" data-colour="james">
+                    <span class="m-name">James Campbell</span>
+                    <span class="m-title">The Barrier</span>
+                    <img data-src="/images/james/james_2.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/jenn/"><span>Jenn Shu</span><span>Typology of Oscillation</span></a>
+                <a href="/jenn/" data-colour="jenn">
+                    <span class="m-name">Jenn Shu</span>
+                    <span class="m-title">Typology of Oscillation</span>
+                    <img data-src="/images/jenn/jenn_1.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/jessie/"><span>Jessie Hua</span><span>The Tales of Hoffmann</span></a>
+                <a href="/jessie/" data-colour="jessie">
+                    <span class="m-name">Jessie Hua</span>
+                    <span class="m-title">The Tales of Hoffman</span>
+                    <img data-src="/images/jessie/jessie_2.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/jie/"><span>Jie Yin</span><span>Triskelion</span></a>
+                <a href="/jie/" data-colour="jie">
+                    <span class="m-name">Jie Yin</span>
+                    <span class="m-title">Triskelion</span>
+                    <img data-src="/images/jie/jie_1.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/joseph/"><span>Joseph Matthew Palmero</span><span>Budots Is Serious Dance Music</span></a>
+                <a href="/joe/" data-colour="joe">
+                    <span class="m-name">Joseph Matthew Palmero</span>
+                    <span class="m-title">Budots Is Serious Dance Music</span>
+                    <img data-src="/images/joe/joe_hover.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/joel/"><span>Joel Brevig</span><span>Sickday 2026</span></a>
+                <a href="/joel/" data-colour="joel">
+                    <span class="m-name">Joel Brevig</span>
+                    <span class="m-title">Sickday 2026</span>
+                    <img data-src="/images/joel/joel_2.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/jom/"><span>Jom Son</span><span>CROAK</span></a>
+                <a href="/jom/" data-colour="jom">
+                    <span class="m-name">Jom Son</span>
+                    <span class="m-title">CROAK</span>
+                    <img data-src="/images/jom/img_1.jpg" alt="">
+                </a>
             </li>
             <li>
-                <a href="/katie/"><span>Katie Bayne</span><span>Healing the Internet, Bit by Bit</span></a>
+                <a href="/katie/" data-colour="katie">
+                    <span class="m-name">Katie Bayne</span>
+                    <span class="m-title">Healing the Internet, Bit by Bit</span>
+                    <img data-src="/images/katie/katie_1.gif" alt="">
+                </a>
             </li>
             <li>
-                <a href="/kaya/"><span>Kaya Tranter</span><span>Future Frames</span></a>
+                <a href="/kaya/" data-colour="kaya">
+                    <span class="m-name">Kaya Tranter</span>
+                    <span class="m-title">Future Frames</span>
+                    <img data-src="/images/kaya/kaya_0.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/kk/"><span>KK Patel</span><span>Out of Line</span></a>
+                <a href="/kk/" data-colour="kk">
+                    <span class="m-name">KK Patel</span>
+                    <span class="m-title">Out of Line</span>
+                    <img data-src="/images/kk/kk_0.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/lucien/"><span>Lucien Yumru</span><span>With Me, Through The Tailwind</span></a>
+                <a href="/lucien/" data-colour="lucien">
+                    <span class="m-name">Lucien Yumru</span>
+                    <span class="m-title">With Me, Through The Tailwind</span>
+                    <img data-src="/images/lucien/hero.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/mackenzie/"><span>Mackenzie Joyner</span><span>Here and <i>Gone</i></span></a>
+                <a href="/mackenzie/" data-colour="mac">
+                    <span class="m-name">Mackenzie Joyner</span>
+                    <span class="m-title">Here and <i>Gone</i></span>
+                    <img data-src="/images/mac/mac_2.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/patrick/"><span>Patrick Baker</span><span>PersonaOS</span></a>
+                <a href="/patrick/" data-colour="pat">
+                    <span class="m-name">Patrick Baker</span>
+                    <span class="m-title">PersonaOS</span>
+                    <img data-src="/images/patrick/Img1.jpg" alt="">
+                </a>
             </li>
             <li>
-                <a href="/shu/"><span>Shu Cai</span><span>Menagerie</span></a>
+                <a href="/shu/" data-colour="shu">
+                    <span class="m-name">Shu Cai</span>
+                    <span class="m-title">Menagerie</span>
+                    <img data-src="/images/shu/shu_0.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/sophie/"><span>Sophie Zhang</span><span>An Index of Memory</span></a>
+                <a href="/sophie/" data-colour="sophie">
+                    <span class="m-name">Sophie Zhang</span>
+                    <span class="m-title">An Index of Memory</span>
+                    <img data-src="/images/sophie/img1.webp" alt="">
+                </a>
             </li>
             <li>
-                <a href="/thomas/"><span>Thomas Houston</span><span>Are You My Twin?</span></a>
+                <a href="/thomas/" data-colour="tom">
+                    <span class="m-name">Thomas Houston</span>
+                    <span class="m-title">Are You My Twin?</span>
+                    <img data-src="/images/tom/tom_hover.webp" alt="">
+                </a>
             </li>
         </ul>
-    </div>
+    </nav>
+    <footer>
+        <p class="footer-text">This website was made for and by the 2026 class of B. of Design (Honours) in Visual Communication at the University of Technology Sydney.</p>
+        <p><b>Instagram </b><br><a href="https://www.instagram.com/vc.hons/" target="_blank" rel="noopener noreferrer">@vc.hons</a></p>
+        <p><b>Past Websites </b><br><a href="https://viscomhons2025.cargo.site/" target="_blank" rel="noopener noreferrer">2025</a></p>
+    </footer>
 </body>
+
 </html>

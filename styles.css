@@ -419,6 +419,11 @@
         }
     }
 
+    /* wrapper only does anything on mobile; on desktop it's as if it isn't there */
+    #hero-pin {
+        display: contents;
+    }
+
     .image-grid {
         width: 100%;
         height: 100%;
@@ -427,6 +432,20 @@
         display: grid;
         grid-template-columns: repeat(9, 1fr);
         grid-template-rows: repeat(12, 8.3%);
+    }
+
+    footer {
+        /* bottom: 0; */
+        width: clamp(300px, 80vw, 600px);
+        height: 100%;
+        margin: 0 auto;
+        padding: 10vh 5vw 10vh 5vw;
+        text-align: center;
+    }
+
+    .footer-text {
+        padding-bottom: 1.5em;
+        text-size: 1.1em;
     }
 
 
@@ -439,15 +458,12 @@
     #about-link {
         padding: 40px;
         position: fixed;
+        z-index: 50;
         width: clamp(170px, 15vw, 300px);
         right: 0;
         color: var(--color);
         /* mix-blend-mode: difference; */
         text-align: right;
-    }
-
-    #m-index {
-        padding-top: 8vh;
     }
 
     #return-link {
@@ -473,7 +489,7 @@
     }
 
     /* INDIVIDUAL PAGE FIXED ELEMENTS */
-    main.profile {
+    .profile {
         height: 100dvh;
         width: 100%;
         overflow: hidden;
@@ -1344,6 +1360,10 @@
     /* MOBILE DIMENSIONS SIZE */
     @media (width < 1000px) {
         :root {
+            /* 4.4vh, but never wider than "COMMUNICATION" can fit: it's ~8.76em
+               wide and gets 90% of (screen - the grid's 30px side padding),
+               starting at column 2 of 10. Update if those change */
+            --title-size: min(4.4vh, calc((100vw - 60px) * 0.1));
             --title-size: clamp(1.5em, 4.4vh, 8vw);
         }
 
@@ -1488,10 +1508,7 @@
             grid-column: 5 / 7;
             grid-row: 15 / 17;
         }
-        #lucien {
-            grid-column: 9 / 11;
-            grid-row: 15 / 17;
-        }
+    
         #pat {
             grid-column: 3 / 5;
             grid-row: 17 / 19;
@@ -1509,22 +1526,142 @@
             grid-row: 17 / 19;
         }
 
-        #m-index {
-            padding: 40px;
-            width: 100%;
+        /* MOBILE HOME: the headshot grid (with the hero text) pins in place while
+           the arrow and names list scroll up normally. After --arrow-travel of
+           scrolling the arrow is sitting under the hero text, the pin lets go,
+           and everything scrolls together. The headshots fade over that same
+           distance (script.js sets --headshot-fade from 0 to 1). */
+        #home-scroll {
+            /* how far the arrow travels up before the hero lets go.
+               bigger = arrow ends closer to the hero text */
+            --arrow-travel: calc(30svh + 20px);
+        }
+
+        #home-scroll > main {
+            height: auto;
+        }
+
+        /* extra space at the bottom of the pin = how long the grid stays pinned.
+           has to be a real spacer, not padding: sticky can't move into padding */
+        #hero-pin {
             display: block;
+
+            &::after {
+                content: '';
+                display: block;
+                height: var(--arrow-travel);
+            }
+        }
+
+        #hero-pin .image-grid {
+            position: sticky;
+            top: 0;
+        }
+
+        /* the arrow starts back over that extra space, i.e. right under the grid.
+           position + z-index keep it and the list painting above the pinned grid */
+        #down-arrow {
+            margin-top: calc(-1 * var(--arrow-travel));
+            position: relative;
+            z-index: 1;
+        }
+
+        #home-scroll .headshot {
+            opacity: calc(1 - var(--headshot-fade, 0));
+            /* no opacity transition, so the fade tracks the finger exactly */
+            transition: background-color 0.5s;
+        }
+
+        /* once faded, the invisible headshots shouldn't catch taps */
+        #home-scroll.headshots-hidden .headshot {
+            pointer-events: none;
+        }
+
+        #m-names {
+            display: block;
+            position: relative;
+            z-index: 1;
+            /* bottom padding has to be > 60svh so the last name can scroll
+               up to the active line (40% down the screen) */
+            padding: 4svh 30px 5svh;
+            font-family: 'Redaction 10';
+
             li {
                 list-style: none;
-                border-top: 1px solid var(--color);
-                padding: 15px 0;         
             }
+
+            /* MAGNIFIER: one size scale (--mag, in em) drives both the text
+               size and the image size. script.js marks the active name with
+               .active and its neighbours with data-near="1" / "2".
+               --mag-max must match the active size: that's when the image
+               fills its whole column */
+            li {
+                --mag: 1.0;
+                --mag-max: 1.4;
+            }
+
+            li[data-near="2"] {
+                --mag: 1.1;
+            }
+
+            li[data-near="1"] {
+                --mag: 1.2;
+            }
+
+            li.active {
+                --mag: 1.4;
+            }
+
+            /* 2-COLUMN GRID: name + title stacked in column 1 (60%),
+               hero image in column 2 (40%) spanning both rows.
+               padding is in rem so the gaps stay the same at every size */
             a {
                 display: grid;
-                grid-template-columns: 40% 40%;
-                gap: 15%;
-                text-decoration: underline;  
-                text-decoration-thickness: 1px;
+                /* 60/40, except when one long word (e.g. "Disembodiment") is
+                   wider than 60%: then column 1 widens to fit it and the image
+                   column takes what's left, instead of the word breaking */
+                grid-template-columns: minmax(min-content, 60%) 1fr;
+                grid-template-rows: auto auto;
+                align-items: start;
+                padding: 1.4rem 5vw;
+                font-size: calc(var(--mag) * 1.1em);
+                line-height: 1.1;
+                text-decoration: none;
+                transition: font-size 0.6s ease;
             }
+
+            .m-name,
+            .m-title {
+                grid-column: 1/3;
+                padding-right: 0.3em;
+            }
+
+            .m-title {
+                font-weight: 700;
+                padding-top: 0.1em;
+            }
+
+            /* 16:9 box with the whole image fitted inside (no cropping), on the
+               right. Full column width on the active name, scaled down with
+               the text everywhere else */
+            img {
+                grid-column: 1/3;
+                padding-top: 0.5em;
+                /* grid-row: 2 / 3; */
+                align-self: center;
+                /* justify-self: end; */
+                width: calc(100% * var(--mag) / var(--mag-max));
+                aspect-ratio: 4/3;
+                object-fit: contain;
+                object-position: left center;
+                transition: width 0.6s ease;
+            }
+        }
+
+        /* script.js keeps the active name still while the spaces open/close;
+           stop the browser's own scroll anchoring from doubling that up */
+        :root {
+            overflow-anchor: none;
         }
 
         /* individual pages */
@@ -1567,7 +1704,7 @@
         }
 
         #right-panel {
-            width: clamp(400px, 100vw, 700px);
+            width: clamp(0px, 100%, 700px);
             margin: 0 auto;
             padding-top: 30px;
         }
