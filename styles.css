@@ -1538,7 +1538,7 @@
 
         /* PADDING MATCHES .IMAGE-GRID SIDE PADDING SO COLUMNS LINE UP */
         .profile-fixed {
-            padding: 5vh 20px;
+            padding: 60px 20px 20px;
             width: 100dvw;
         }
 
@@ -1563,6 +1563,7 @@
         #left-panel {
             grid-template-columns: 1fr;
             padding-bottom: 50px;
+            padding-top: 150px;
         }
 
         #right-panel {
