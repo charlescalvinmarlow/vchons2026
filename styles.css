@@ -1213,7 +1213,7 @@
     /* MOBILE DIMENSIONS SIZE */
     @media (width < 1000px) {
         :root {
-            --title-size: clamp(2em, 4.4vh, 4.4vh);
+            --title-size: clamp(1.5em, 4.4vh, 8vw);
         }
 
         /* home page */
