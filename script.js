@@ -1,3 +1,5 @@
+const canHover = () => window.matchMedia('(hover: hover)').matches;
+
 const uts = document.getElementById('utsP');
 const visual = document.getElementById('visualP');
 const comm = document.getElementById('communicationP');
@@ -229,6 +231,9 @@ tom.addEventListener("mouseout", (event) => {
 
 
 function addText(one, two, three, four, five, six, seven) {
+    // check if the device has hover and exit if it doesn't
+    if (!canHover()) return;
+    
     uts.innerHTML = one;
     visual.innerHTML = two;
     comm.innerHTML = three
