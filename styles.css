@@ -62,56 +62,108 @@
         /* INDIVIDUAL PERSON COLOURS */
         --anja-bg: #ccf7f0;
         --anja-fg: #2a2670;
+        --anja-difference: rgb(162, 209, 128);
+
         --arkie-bg: rgb(246, 255, 0);
         --arkie-fg: rgb(0, 60, 255);
+        --arkie-difference: rgb(246, 195, 255);
+
         --chantelle-bg: #E4F6C2;
         --chantelle-fg: #084400;
+        --chantelle-difference: rgb(220, 178, 194);
+
         --charli-bg: rgb(228, 255, 232);
         --charli-fg: rgb(0, 114, 15);
+        --charli-difference: rgb(228, 141, 217);
+
         --charles-bg: rgb(27, 242, 185);
         --charles-fg: rgb(59, 0, 136);
+        --charles-difference: rgb(32, 242, 49);
+
         --cheylon-bg: #d8cfff;
         --cheylon-fg: #3815D2;
+        --cheylon-difference: rgb(160, 186, 45);
+
         --dan-bg: rgb(240, 240, 240);
         --dan-fg: rgb(40, 40, 29);
+        --dan-difference: rgb(200, 200, 211);
+
         --elaine-bg: #FFF6B6;
         --elaine-fg: #66023C;
+        --elaine-difference: rgb(153, 244, 122);
+
         --ellie-bg: #F5F5F5;
         --ellie-fg: #264E36;
+        --ellie-difference: rgb(207, 167, 191);
+
         --jade-bg: #fff3cf;
         --jade-fg: #99007a;
+        --jade-difference: rgb(102, 243, 85);
+
         --james-bg: #E6DACF;
         --james-fg: #2C4466;
+        --james-difference: rgb(186, 150, 105);
+
         --jenn-bg: rgb(232, 236, 240);
         --jenn-fg: rgb(31, 114, 190);
+        --jenn-difference: rgb(201, 122, 50);
+
         --jessie-bg: rgb(255, 255, 255);
         --jessie-fg: rgb(0, 0, 255);
+        --jessie-difference: rgb(255, 255, 0);
+
         --jie-bg: rgb(255, 233, 233);
         --jie-fg: rgb(69, 47, 47);
+        --jie-difference: rgb(186, 186, 186);
+
         --joe-bg: #D9ff00;
         --joe-fg: #080808;
+        --joe-difference: rgb(209, 247, 8);
+
         --joel-bg: rgb(203, 205, 207);
         --joel-fg: #004ac2;
+        --joel-difference: rgb(203, 131, 13);
+
         --jom-bg: rgb(184, 255, 114);
         --jom-fg: rgb(15, 65, 0);
+        --jom-difference: rgb(169, 190, 114);
+
         --katie-bg: #ffeaff;
         --katie-fg: #a00053;
+        --katie-difference: rgb(95, 234, 172);
+
         --kaya-bg: #f2ece6;
         --kaya-fg: #4b4e00;
+        --kaya-difference: rgb(167, 158, 230);
+
         --kk-fg: #2d080a; 
         --kk-bg: #ff7ba8;
+        --kk-difference: rgb(210, 115, 158);
+
         --lucien-bg: rgb(225, 215, 194);
         --lucien-fg: rgb(78, 61, 61);
+        --lucien-difference: rgb(147, 154, 133);
+
         --mac-bg: #fff4dc;
         --mac-fg: #0039ab;
-        --shu-bg: #e0dbe3;
-        --shu-fg: #473572;
-        --sophie-bg: #ecfff5;
-        --sophie-fg: #0e4e5c;
-        --tom-bg: rgb(231, 255, 203);
-        --tom-fg: rgb(3, 47, 85);
+        --mac-difference: rgb(255, 187, 49);
+
         --pat-bg: #1fb3ef;
         --pat-fg: #0f0f15;
+        --pat-difference: rgb(16, 164, 218);
+
+        --shu-bg: #e0dbe3;
+        --shu-fg: #473572;
+        --shu-difference: rgb(153, 166, 113);
+
+        --sophie-bg: #ecfff5;
+        --sophie-fg: #0e4e5c;
+        --sophie-difference: rgb(222, 177, 153);
+
+        --tom-bg: rgb(231, 255, 203);
+        --tom-fg: rgb(3, 47, 85);
+        --tom-difference: rgb(228, 208, 118);
+
         /* --title-size: 8.5vh; */
         --title-size: clamp(2em, 8vw, 8.5vh);
         color: var(--color);
@@ -131,161 +183,240 @@
         font-family: 'Redaction 10';
     }
 
-    /* INDIVIDUAL PAGE STYLING: SOPHIE ZHANG */
-    #pageid-sophie {
-        color: var(--sophie-fg);
-        background-color: var(--sophie-bg);
-        --current-color: var(--sophie-fg);
-    }
+    /* INDIVIDUAL PAGE STYLING */
 
     #pageid-anja {
         color: var(--anja-fg);
         background-color: var(--anja-bg);
         --current-color: var(--anja-fg);
+        .profile-fixed, #return-link {
+            color: var(--anja-difference);
+        }
     }
 
     #pageid-arkie {
         color: var(--arkie-fg);
         background-color: var(--arkie-bg);
         --current-color: var(--arkie-fg);
+        .profile-fixed, #return-link {
+            color: var(--arkie-difference);
+        }
     }
 
     #pageid-chantelle {
         color: var(--chantelle-fg);
         background-color: var(--chantelle-bg);
         --current-color: var(--chantelle-fg);
+        .profile-fixed, #return-link {
+            color: var(--chantelle-difference);
+        }
     }
 
     #pageid-charles {
         color: var(--charles-fg);
         background-color: var(--charles-bg);
         --current-color: var(--charles-fg);
+        .profile-fixed, #return-link {
+            color: var(--charles-difference);
+        }
     }
 
     #pageid-charli {
         color: var(--charli-fg);
         background-color: var(--charli-bg);
         --current-color: var(--charli-fg);
+        .profile-fixed, #return-link {
+            color: var(--charli-difference);
+        }
     }
 
     #pageid-cheylon {
         color: var(--cheylon-fg);
         background-color: var(--cheylon-bg);
         --current-color: var(--cheylon-fg);
+        .profile-fixed, #return-link {
+            color: var(--cheylon-difference);
+        }
     }
 
     #pageid-daniel {
         color: var(--dan-fg);
         background-color: var(--dan-bg);
         --current-color: var(--dan-fg);
+        .profile-fixed, #return-link {
+            color: var(--dan-difference);
+        }
     }
 
     #pageid-elaine {
         color: var(--elaine-fg);
         background-color: var(--elaine-bg);
         --current-color: var(--elaine-fg);
+        .profile-fixed, #return-link {
+            color: var(--elaine-difference);
+        }
     }
 
     #pageid-ellie {
         color: var(--ellie-fg);
         background-color: var(--ellie-bg);
         --current-color: var(--ellie-fg);
+        .profile-fixed, #return-link {
+            color: var(--ellie-difference);
+        }
     }
 
     #pageid-jade {
         color: var(--jade-fg);
         background-color: var(--jade-bg);
         --current-color: var(--jade-fg);
+        .profile-fixed, #return-link {
+            color: var(--jade-difference);
+        }
     }
 
     #pageid-james {
         color: var(--james-fg);
         background-color: var(--james-bg);
         --current-color: var(--james-fg);
+        .profile-fixed, #return-link {
+            color: var(--james-difference);
+        }
     }
 
     #pageid-jenn {
         color: var(--jenn-fg);
         background-color: var(--jenn-bg);
         --current-color: var(--jenn-fg);
+        .profile-fixed, #return-link {
+            color: var(--jenn-difference);
+        }
     }
 
     #pageid-jessie {
         color: var(--jessie-fg);
         background-color: var(--jessie-bg);
         --current-color: var(--jessie-fg);
+        .profile-fixed, #return-link {
+            color: var(--jessie-difference);
+        }
     }
 
     #pageid-joseph {
         color: var(--joe-fg);
         background-color: var(--joe-bg);
         --current-color: var(--joe-fg);
+        .profile-fixed, #return-link {
+            color: var(--joe-difference);
+        }
     }
 
     #pageid-jie {
         color: var(--jie-fg);
         background-color: var(--jie-bg);
         --current-color: var(--jie-fg);
+        .profile-fixed, #return-link {
+            color: var(--jie-difference);
+        }
     }
 
     #pageid-joel {
         color: var(--joel-fg);
         background-color: var(--joel-bg);
         --current-color: var(--joel-fg);
+        .profile-fixed, #return-link {
+            color: var(--joel-difference);
+        }
     }
 
     #pageid-jom {
         color: var(--jom-fg);
         background-color: var(--jom-bg);
         --current-color: var(--jom-fg);
+        .profile-fixed, #return-link {
+            color: var(--jom-difference);
+        }
     }
 
     #pageid-katie {
         color: var(--katie-fg);
         background-color: var(--katie-bg);
         --current-color: var(--katie-fg);
+        .profile-fixed, #return-link {
+            color: var(--katie-difference);
+        }
     }
 
     #pageid-kaya {
         color: var(--kaya-fg);
         background-color: var(--kaya-bg);
         --current-color: var(--kaya-fg);
+        .profile-fixed, #return-link {
+            color: var(--kaya-difference);
+        }
     }
 
     #pageid-kk {
         color: var(--kk-fg);
         background-color: var(--kk-bg);
         --current-color: var(--kk-fg);
+        .profile-fixed, #return-link {
+            color: var(--kk-difference);
+        }
     }
 
     #pageid-lucien {
         color: var(--lucien-fg);
         background-color: var(--lucien-bg);
         --current-color: var(--lucien-fg);
+        .profile-fixed, #return-link {
+            color: var(--lucien-difference);
+        }
     }
 
     #pageid-mac {
         color: var(--mac-fg);
         background-color: var(--mac-bg);
         --current-color: var(--mac-fg);
+        .profile-fixed, #return-link {
+            color: var(--mac-difference);
+        }
     }
 
     #pageid-pat {
         color: var(--pat-fg);
         background-color: var(--pat-bg);
         --current-color: var(--pat-fg);
+        .profile-fixed, #return-link {
+            color: var(--pat-difference);
+        }
     }
 
     #pageid-shu {
         color: var(--shu-fg);
         background-color: var(--shu-bg);
         --current-color: var(--shu-fg);
+        .profile-fixed, #return-link {
+            color: var(--shu-difference);
+        }
     }
 
     #pageid-tom {
         color: var(--tom-fg);
         background-color: var(--tom-bg);
         --current-color: var(--tom-fg);
+        .profile-fixed, #return-link {
+            color: var(--tom-difference);
+        }
+    }
+
+    #pageid-sophie {
+        color: var(--sophie-fg);
+        background-color: var(--sophie-bg);
+        --current-color: var(--sophie-fg);
+        .profile-fixed, #return-link {
+            color: var(--sophie-difference);
+        }
     }
 
     .image-grid {
