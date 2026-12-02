@@ -269,6 +269,23 @@
             </div> -->
         </div>
     </main>
+
+    <script>
+        // desktop: the right panel (video) has nothing to scroll, so scrolling
+        // over it scrolls the left text panel instead of getting stuck
+        const aboutLeft = document.getElementById('about-left-panel');
+        const aboutRight = document.getElementById('about-right-panel');
+
+        aboutRight.addEventListener('wheel', (event) => {
+            // stacked on mobile: the whole page scrolls, so leave it alone
+            if (getComputedStyle(aboutLeft).overflowY === 'visible') return;
+
+            event.preventDefault();
+            // some mice report scroll in lines rather than pixels
+            const lineHeight = event.deltaMode === 1 ? 16 : 1;
+            aboutLeft.scrollBy(0, event.deltaY * lineHeight);
+        }, { passive: false });
+    </script>
 </body>
 
 </html>
