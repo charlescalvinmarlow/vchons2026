@@ -1994,6 +1994,45 @@
             padding-top: 30px;
         }
 
+        /* ABOUT PAGE: stack the text panel on top of the video panel and
+           scroll the whole page (no split scroll), same as the profile pages */
+        #about-page {
+            height: auto;
+            overflow: visible;
+        }
+
+        #about-left-panel,
+        #about-right-panel {
+            grid-column: 1 / -1;
+            grid-row: auto;
+            height: auto;
+            overflow: visible;
+        }
+
+        /* has to match the desktop "#about-page #about-right-panel" rule's
+           strength to undo its overflow: hidden. Otherwise the panel stays a
+           scroll container with overscroll-behavior: contain, and a swipe
+           that starts on the video gets stuck instead of scrolling the page */
+        #about-page #about-right-panel {
+            overflow: visible;
+            overscroll-behavior: auto;
+        }
+
+        #about-left-panel {
+            padding: 15vh 8vw 50px;
+        }
+
+        /* video at full width and its own shape, rather than a fixed height */
+        #about-right-panel video {
+            height: auto;
+        }
+
+        /* the fixed "About" heading would sit over the text as the page
+           scrolls, so let it scroll away with the page instead */
+        #about-heading {
+            position: absolute;
+        }
+
         #project-synopsis-heading {
             padding: 12vh 0 8vh;
         }
